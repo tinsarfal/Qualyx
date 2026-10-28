@@ -49,6 +49,13 @@ Use `-r` when updating so Android keeps the app's existing data and settings.
 
 ## Add the game files
 
+In Qualyx 1.0.85, you can download your owned copy directly from **Settings →
+Game files → Download Half-Life: Alyx from Steam (optional)**. Sign in with the
+Steam account that owns Alyx, choose an empty game folder, and allow about
+70 GiB of free space. The downloader supports Steam Guard, background progress,
+and pause/resume. Downloading the complete retail game still needs acceptance
+testing. You can also copy an existing PC installation as described below.
+
 You only need the `hlvr` and `core` folders inside your *Half-Life: Alyx*
 `game` folder. Copy those two folders to `/sdcard/Qualyx/game` on the headset.
 You can copy the entire `game` folder instead if you prefer; the other folders
